@@ -1,10 +1,10 @@
-#*****{Level 0}*****#
+*****{Level 0}*****
 In this level, I connected to the Bandit server using the ssh command on port 2220.
 I used the username bandit0 and the password bandit0 given on the website.
 The login worked and I got the command prompt of the game.
 ***CODE I USED IN THIS LEVEL***
 ssh bandit0@bandit.labs.overthewire.org -p 2220   
-#------------END OF LEVEL 0-------------#
+------------END OF LEVEL 0-------------
 
 #*****{Level 0 - 1}*****#
 After logging in, I used the ls command to see the files in the home directory.
